@@ -193,7 +193,7 @@ GtkGrid:insensitive {
  * assistant *
  *************/
 GtkAssistant .sidebar .highlight {
-    font: bold;
+    font-weight: bold;
 }
 
 GtkAssistant .sidebar {
@@ -337,7 +337,7 @@ GtkAssistant .sidebar {
                                       shade(@theme_bg_color, 0.95)
                                       );
     color: @theme_fg_color;
-    box-shadow: 
+    box-shadow: none;
 }
 
 .button.flat:active,
@@ -1666,7 +1666,7 @@ GtkLevelBar.vertical {
 .scale.slider:insensitive {
     background-color: shade(@theme_bg_color, 0.8);
     background-image: none;
-    border-color shade(@theme_bg_color, 0.85);
+    border-color: shade(@theme_bg_color, 0.85);
 }
 
 .scale.slider.fine-tune:active,
@@ -2183,9 +2183,9 @@ GtkStatusbar .frame {
 GtkSwitch {
     padding: 0;
     border-radius: 20px;
-    font: bold condensed;
+    font-weight: bold;
     font-size:0;
-    width: 10px;
+    min-width: 10px;
 }
 
 GtkSwitch.slider {
@@ -2367,7 +2367,7 @@ GtkColorButton.button {
 }
 /* pantheon photos label fix */
 .header-bar .title {
-    font: bold;
+    font-weight: bold;
     padding: 0 12px;
 }
 
@@ -2380,7 +2380,7 @@ GtkColorButton.button {
 }
 
 .header-bar .subtitle {
-    font: smaller;
+    font-size: smaller;
     padding: 0 12px;
 }
 
@@ -3373,12 +3373,12 @@ GtkViewport.frame {
 }
 
 .action-bar .title {
-    font: bold;
+    font-weight: bold;
     padding: 0 12px;
 }
 
 .action-bar .subtitle {
-    font: smaller;
+    font-size: smaller;
     padding: 0 12px;
 }
 
@@ -3942,7 +3942,7 @@ GtkBubbleWindow .toolbar {
 }
 
 .titlebar .title {
-    font: bold;
+    font-weight: bold;
 }
 
 
